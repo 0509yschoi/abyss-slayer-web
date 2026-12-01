@@ -1,2 +1,12 @@
-# abyss-slayer-web
-Abyss Slayer game files for app auto-update
+# 심연의 슬레이어 — 게임 파일
+
+안드로이드 앱이 켜질 때 이 저장소의 파일을 받아 게임을 최신으로 바꿉니다. 직접 고치지 말고 abyss-slayer 저장소에서 빌드해 올리세요.
+
+| 파일 | 내용 |
+|---|---|
+| `dev.html` | 개발자 버전 (광고 없이 보상) |
+| `index.html` | 정식 버전 (보상형 광고) |
+
+현재 게임 버전: **v2.19.0**
+
+앱이 파일을 받으려면 이 저장소가 **공개(Public)** 여야 합니다.
